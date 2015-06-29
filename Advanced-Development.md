@@ -10,7 +10,7 @@ SoMo can be programmed directly from the Arduino IDE - simply select the Arduino
 
 SoMo is based on the MPU-9150 IMU (Inertial Measurement Unit) integrated circuit.  The Datasheet is available in the Documentation repository at [https://github.com/SonicWear/Documentation](https://github.com/SonicWear/Documentation) .
 
-The IMU gives you 9 "degrees of freedom":
+The IMU measures 9 "degrees of freedom":
 
 1. Acceleration X
 1. Acceleration Y
