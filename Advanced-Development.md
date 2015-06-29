@@ -2,7 +2,9 @@ This page contains more technical details for expert users who are creating or m
 
 ## Technical Details.
 
-SoMo is 100% compatible with the [Arduino Leonardo](https://www.arduino.cc/en/Main/ArduinoBoardLeonardo).  In other words, it uses the Leonardo Bootloader and the same microcontroller.   It can be programmed directly from the Arduino IDE - simply select the Arduino Leonardo inside the Arduino IDE and the correct serial port.  (Be careful not to select the serial port that corresponds to the USB XBee Receiver.)
+SoMo is 100% compatible with the [Arduino Leonardo](https://www.arduino.cc/en/Main/ArduinoBoardLeonardo).  In other words, it uses the Leonardo bootloader and the same microcontroller.   
+
+SoMo can be programmed directly from the Arduino IDE - simply select the Arduino Leonardo inside the Arduino IDE and the correct serial port.  (Be careful not to select the serial port that corresponds to the USB XBee Receiver.)
 
 ## Sensor
 
@@ -24,8 +26,31 @@ The IMU is accessible through I2C at address 0x68 (default).
 
 ## Libraries
 
-There are several Arduino libraries that provide simple access to the IMU from within the Arduino environment.
+There are several Arduino libraries that provide simple access to the IMU from within the Arduino environment:
 
-### 
+### Wire and I2CDev
 
+These are required to poll the IMU over I2C.
+
+* https://www.arduino.cc/en/Reference/Wire
+* https://github.com/jrowberg/i2cdevlib
+
+### MPU-6050
+
+* https://github.com/jrowberg/i2cdevlib/tree/master/Arduino/MPU6050  (also supports the MPU-9150)
+
+### MPU-9150
+
+_Not tested_ - an upgrade to the above library explicitly for the MPU-9150.
+
+https://github.com/jrowberg/i2cdevlib/tree/master/Arduino/MPU9150
+
+### RTIMULib
+
+This is a more advanced library that provides Kalman filtering (smoothing), sensor fusion and optional quaternion output.  It also provides a short sketch to calibrate the magnetometer - required for the sensor fusion.  The raw 9DOF data is still available.
+
+This has been confirmed to work with the SoMo V5 but has not been extensively tested.
+
+https://github.com/richards-tech/RTIMULib-Arduino
+https://github.com/richards-tech/RTIMULib
 
