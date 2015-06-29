@@ -1,6 +1,6 @@
 This page contains more technical details for expert users who are creating or modifying custom Arduino sketches for SoMo.
 
-## Technical Details.
+## Technical Details
 
 SoMo is 100% compatible with the [Arduino Leonardo](https://www.arduino.cc/en/Main/ArduinoBoardLeonardo).  In other words, it uses the Leonardo bootloader and the same microcontroller.   
 
@@ -51,6 +51,6 @@ This is a more advanced library that provides Kalman filtering (smoothing), sens
 
 This has been confirmed to work with the SoMo V5 but has not been extensively tested.
 
-https://github.com/richards-tech/RTIMULib-Arduino
-https://github.com/richards-tech/RTIMULib
+* https://github.com/richards-tech/RTIMULib-Arduino
+* https://github.com/richards-tech/RTIMULib
 
