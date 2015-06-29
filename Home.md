@@ -1,4 +1,4 @@
-Welcome to the SonicWear Developer wiki! Here you can find details for programming the SoMo V5 and legacy SoMo V4 boards.
+Welcome to the SonicWear Developer wiki! Here you can find details for programming the [[SoMo V5]] and legacy [[SoMo V4]] boards.
 
 ## Getting Started
 
@@ -31,7 +31,7 @@ SoMo is compatible with the Arduino Leonardo.  To program and upload code, the f
 
 Sample Arduino sketches to get you started are provided in the Code repository located at [https://github.com/SonicWear/Code](https://github.com/SonicWear/Code) .   These can be loaded as-is or modified and uploaded into SoMo using the Arduino IDE.
 
-Fore more advanced development, refer to the Advanced Development page.
+Fore more advanced development, refer to the [[Advanced Development]] page.
 
 
 ## Using SoMo with MaxMSP
