@@ -27,7 +27,11 @@ Note that the board will always be on when charging, regardless of the switch po
 
 ## Programming SoMo
 
-SoMo is compatible with the Arduino Leonardo.  To program and upload code, the free Arduino IDE[Arduino IDE](https://www.arduino.cc/en/Main/Software) may be used.  The latest version (currently 1.6.5) is recommended.
+SoMo is compatible with the Arduino Leonardo.  To program and upload code, the free [Arduino IDE](https://www.arduino.cc/en/Main/Software) may be used.  The latest version (1.6.5 or higher) is recommended.
+
+Sample Arduino sketches to get you started are provided in the Code repository located at [https://github.com/SonicWear/Code](https://github.com/SonicWear/Code) .   These can be loaded as-is or modified and uploaded into SoMo using the Arduino IDE.
+
+Fore more advanced development, refer to the Advanced Development page.
 
 
 ## Using SoMo with MaxMSP
