@@ -49,7 +49,7 @@ https://github.com/jrowberg/i2cdevlib/tree/master/Arduino/MPU9150
 
 ### RTIMULib
 
-This is a more advanced library that provides Kalman filtering (smoothing), sensor fusion and optional quaternion output, which is useful for visualizations.  It also provides a short sketch to calibrate the magnetometer - required for the sensor fusion.  The raw 9DOF data is still available.
+This is a more advanced library that provides [Kalman Filtering](https://en.wikipedia.org/wiki/Kalman_filter) (smoothing), [sensor fusion](https://en.wikipedia.org/wiki/Sensor_fusion) and optional [Quaternion](https://en.wikipedia.org/wiki/Quaternion) output, which is useful for visualizations.  It also provides a short sketch to calibrate the magnetometer - required for the sensor fusion to function correctly.  The raw 9DOF data is still available.
 
 In addition to the raw data, the sensor fusion provides an absolute pitch, roll, and yaw of the sensor orientation.
 
