@@ -6,6 +6,10 @@ SoMo is 100% compatible with the [Arduino Leonardo](https://www.arduino.cc/en/Ma
 
 SoMo can be programmed directly from the [Arduino IDE](https://www.arduino.cc/en/Main/Software) - simply select the Arduino Leonardo inside the Arduino IDE and the correct serial port.  (Be careful not to select the serial port that corresponds to the USB XBee Receiver.)
 
+## Wireless Communications
+
+SoMo uses [[XBee]] radios to communicate.
+
 ## Sensor
 
 SoMo is based on the MPU-9150 IMU (Inertial Measurement Unit) integrated circuit.  The Datasheet is available in the Documentation repository at [https://github.com/SonicWear/Documentation](https://github.com/SonicWear/Documentation) .
