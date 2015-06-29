@@ -1,4 +1,4 @@
-Welcome to the SonicWear Developer wiki! Here you can find details for programming the [[SoMo V5]] boards.
+Welcome to the SonicWear Developer wiki! Here you can find details for programming the SoMo V5 boards.
 
 ## Getting Started
 
@@ -31,13 +31,16 @@ SoMo is compatible with the Arduino Leonardo.  To program and upload code, the f
 
 Sample Arduino sketches to get you started are provided in the Code repository located at [https://github.com/SonicWear/Code](https://github.com/SonicWear/Code) .   These can be loaded as-is or modified and uploaded into SoMo using the Arduino IDE.
 
-Fore more advanced development, refer to the [[Advanced Development]] page.
+For more advanced development, refer to the [[Advanced Development]] page.
 
 
 ## Using SoMo with MaxMSP
 
 SoMo is compatible with the [SensorBox](https://cycling74.com/toolbox/sensorbox/) interface protocol from Cycling '74, developers of MaxMSP.
 
+Note that an extra byte has been added to the beginning of the data packet to specify the Unit ID (Dancer #) when multiple SoMos are being used.
+
+This requires the [SoMo SensorBox](https://github.com/SonicWear/Code/tree/master/SoMo_SensorBox) patch to be running on the SoMo itself.
 
 ## Recommended Software  (MacOS X)
 
