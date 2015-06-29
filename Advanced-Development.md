@@ -37,6 +37,8 @@ These are required to poll the IMU over I2C.
 
 ### MPU-6050
 
+This library returns the raw IMU data with a single function call.
+
 * https://github.com/jrowberg/i2cdevlib/tree/master/Arduino/MPU6050  (also supports the MPU-9150)
 
 ### MPU-9150
