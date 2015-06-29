@@ -1,19 +1,41 @@
 Welcome to the SonicWear Developer wiki! Here you can find details for programming the SoMo V5 and legacy SoMo V4 boards.
 
-# Getting Started
+## Getting Started
+
+SoMo consists of two parts: 
+
+1. The wearable SoMo sensor board and wireless Transmitter with battery, and 
+2. The USB Receiver that plugs into your computer.
+
+Plug the USB Receiver into any free USB port on your computer.  This will create a virtual Serial port that is used to receive the sensor data.
+
+### Charging SoMo
+
+To charge the SoMo battery, use a USB A to Micro-B cable (the same used for most smartphones) into the Micro-B jack on the SoMo board with the battery connected.  The **red** LED will light while the battery charges, and will turn off when the battery is fully charged.
 
 
-# Programming SoMo
+### Using SoMo
+
+SoMo can be turned on and off using the slider switch at the top of the board.   
+
+To turn it on, move the switch towards the battery connector (labelled "On").  
+
+To turn it off, move the switch away from the battery connector.
+
+Note that the board will always be on when charging, regardless of the switch position.  The **green** LED will light up when the SoMo is on and the program is running.
+
+
+## Programming SoMo
 
 SoMo is compatible with the Arduino Leonardo.  To program and upload code, the free Arduino IDE[Arduino IDE](https://www.arduino.cc/en/Main/Software) may be used.  The latest version (currently 1.6.5) is recommended.
 
 
-# Using SoMo with MaxMSP
+## Using SoMo with MaxMSP
 
 SoMo is compatible with the [SensorBox](https://cycling74.com/toolbox/sensorbox/) interface protocol from Cycling '74, developers of MaxMSP.
 
 
-# Recommended Software  (MacOS X)
+## Recommended Software  (MacOS X)
 
 To make SoMo appear as a MIDI device in MacOS X, the following free tool can be used.  Note that this is **not** required if you are using the SensorBox interface described above.
 
@@ -22,7 +44,7 @@ To make SoMo appear as a MIDI device in MacOS X, the following free tool can be 
 _Note_ Set Hairless MIDI to receive on the virtual .usbserial port (not the Arduino Leonardo port) at 57600 baud (default).   Then set the output to your app's MIDI input port.
 
 
-# Recommended Software (Windows)
+## Recommended Software (Windows)
 
 To make SoMo appear as a MIDI device in Windows, two free tools can be used.  Note that both are required:
 
