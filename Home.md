@@ -59,3 +59,7 @@ To make SoMo appear as a MIDI device in Windows, two free tools can be used.  No
 1. Hairless MIDI to Serial Bridge  [http://projectgus.github.io/hairless-midiserial/](http://projectgus.github.io/hairless-midiserial/) may be used to receive and parse the incoming MIDI data.
 
 _Note_ Set Hairless MIDI to receive on the virtual COM port (not the Arduino Leonardo port) at 57600 baud (default).   Then set the output to the virtual MIDI port created in loopMIDI.
+
+## More Resources
+
+Check out the SoMo Tech Support&Development Forums at [http://sonicwear.ca/forums/](http://sonicwear.ca/forums/)
