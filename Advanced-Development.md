@@ -8,7 +8,7 @@ SoMo can be programmed directly from the [Arduino IDE](https://www.arduino.cc/en
 
 ## Wireless Communications
 
-SoMo uses [[XBee]] radios to communicate.
+SoMo uses [[XBee|XBees]] radios to communicate.
 
 ## Sensor
 
