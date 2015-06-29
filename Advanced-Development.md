@@ -1,4 +1,4 @@
-This page contains more technical details for expert users who are creating or modifying custom Arduino sketches for SoMo.
+This page contains more technical details for expert users who are creating or modifying custom Arduino sketches for SoMo.  Currently it contains several links to information, be sure to check out the examples at [https://github.com/SonicWear/Code](https://github.com/SonicWear/Code) to see some example implementations.
 
 ## Technical Details
 
