@@ -80,6 +80,11 @@ SoMo V5 and above have the following Arduino pinout:
 * D9: Header I/O #1
 * D10: Header I/O #2  (shared with DIO0 on Arduino)
 
-The header pinout from bottom to top is as follows: GND (square hole), D9, D10, Vcc = regulated 3.3V
+The header pinout from bottom to top is as follows: 
+
+* GND (square hole)
+* D9
+* D10
+* Vcc = regulated 3.3V
 
 Note that the pinouts for the slightly [[SoMo V4]] are different.
