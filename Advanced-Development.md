@@ -4,7 +4,7 @@ This page contains more technical details for expert users who are creating or m
 
 SoMo is 100% compatible with the [Arduino Leonardo](https://www.arduino.cc/en/Main/ArduinoBoardLeonardo).  In other words, it uses the Leonardo bootloader and the same microcontroller.   
 
-SoMo can be programmed directly from the Arduino IDE - simply select the Arduino Leonardo inside the Arduino IDE and the correct serial port.  (Be careful not to select the serial port that corresponds to the USB XBee Receiver.)
+SoMo can be programmed directly from the [Arduino IDE](https://www.arduino.cc/en/Main/Software) - simply select the Arduino Leonardo inside the Arduino IDE and the correct serial port.  (Be careful not to select the serial port that corresponds to the USB XBee Receiver.)
 
 ## Sensor
 
