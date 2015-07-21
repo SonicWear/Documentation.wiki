@@ -2,10 +2,11 @@ Welcome to the SonicWear Developer wiki! Here you can find details for programmi
 
 ## Getting Started
 
-SoMo consists of two parts: 
+SoMo consists of three parts: 
 
 1. The wearable SoMo sensor board and wireless Transmitter with battery, and 
 2. The USB Receiver that plugs into your computer.
+3. The software that generates the sound.
 
 Plug the USB Receiver into any free USB port on your computer.  This will create a virtual Serial port that is used to receive the sensor data.
 
